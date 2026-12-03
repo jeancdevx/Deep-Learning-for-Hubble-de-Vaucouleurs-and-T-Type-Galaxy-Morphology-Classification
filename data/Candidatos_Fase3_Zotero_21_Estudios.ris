@@ -1,0 +1,852 @@
+TY  - JOUR
+AU  - Serrano-Pérez, J
+AU  - Hernández, RD
+AU  - Sucar, LE
+TI  - Bayesian and convolutional networks for hierarchical morphological classification of galaxies
+T2  - EXPERIMENTAL ASTRONOMY
+LA  - English
+KW  - Morphological galaxy classification
+KW  - Hierarchical classification
+KW  - Bayesian networks
+KW  - Convolutional neural networks
+KW  - NEURAL-NETWORKS
+AB  - In the universe, there are up to 2 trillion galaxies with different features ranging from the number of stars, light spectrum, age, or visual appearance. Consequently, automatic classifiers are required to perform this task; furthermore, as shown by some related works, while greater the number of classes considered, the performance of the classifiers tends to decrease. This work is focused on the morphological classification of galaxies. They can be associated with a subset of 10 classes arranged in a hierarchy derived from the Hubble sequence. The proposed method, Bayesian and Convolutional Neural Networks (BCNN), is composed of two main modules. The first module is a convolutional neural network trained with the images of galaxies, and its predictions feed the second module. The second module is a Bayesian network that evaluates the hierarchy and helps to improve the prediction accuracy by combining the predictions of the first module through probabilistic inference over the Bayesian network. A collection of galaxies sourced from the Principal Galaxies Catalog and the APM Equatorial Catalogue of Galaxies are used to perform the experiments. The results show that BCNN performed better than five CNNs in multiple evaluation measures, reaching the scores 83% in hierarchical F-measure, 78% in accuracy, and 67% in exact match evaluation.
+AD  - Inst Nacl Astrofis Opt & Electr, Comp Sci Dept, Luis Enr Erro 1, Cholula 72840, Puebla, Mexico
+AD  - Inst Nacl Astrofis Opt & Electr, Opt Dept, Luis Enr Erro 1, Cholula 72840, Puebla, Mexico
+C3  - Instituto Nacional de Astrofisica, Optica y Electronica
+C3  - Instituto Nacional de Astrofisica, Optica y Electronica
+FU  - CONAHCYT [(CVU) 84075]
+FX  - J. Serrano-Perez acknowledges the support from CONAHCYT scholarship number (CVU) 84075.
+PU  - SPRINGER
+PI  - DORDRECHT
+PA  - VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN  - 0922-6435
+SN  - 1572-9508
+J9  - EXP ASTRON
+JI  - Exp. Astron.
+DA  - OCT
+PY  - 2024
+VL  - 58
+IS  - 2
+C7  - 5
+DO  - 10.1007/s10686-024-09950-y
+WE  - Science Citation Index Expanded (SCI-EXPANDED)
+AN  - WOS:001302452200001
+N1  - Times Cited in Web of Science Core Collection:  5
+Total Times Cited:  5
+Cited Reference Count:  47
+N1  - PRISMA_ID: R003 | Source_DB: Web of Science
+KW  - PRISMA_R003
+UR  - https://doi.org/10.1007/s10686-024-09950-y
+ER  -
+
+TY  - JOUR
+AU  - Muzas, T
+AU  - Misiunas, AVM
+AU  - Meskauskas, T
+TI  - Evaluation of domain-specific convolutional neural network layers for galaxy classification tasks
+T2  - NONLINEAR ANALYSIS-MODELLING AND CONTROL
+LA  - English
+KW  - domain-specific layers
+KW  - galaxy morphology classification
+KW  - Galaxy Zoo
+KW  - model tuning
+KW  - convolutional neural networks
+KW  - MORPHOLOGICAL CLASSIFICATIONS
+KW  - ZOO
+AB  - Due to increasing amount of data, galaxy image classification is being automated using machine learning, with the most common approach being convolutional neural networks (CNNs). Using domain-specific observations about galaxy morphology, we propose two CNN layers-Focal and Wave. The Focal layer highlights information in the center, while the Wave layer is designed to highlight spiral arms. A comprehensive evaluation of layers is performed using datasets of 4 and 11 (not yet deeply studied) galaxy types, with and without augmentations. With no augmentations, our models outperform best results of models used in other studies with Wilcoxon signed-rank test's p-value of pF1 = 0.002 for both 4 and 11 classes in terms of F1 score (used to better evaluate performance due to inherent class imbalance). Moreover, our layers help reduce overfitting and reliance on augmentation combinations, as our models, despite benefiting less from augmentations, still achieve results comparable to other augmented models. Additionally, our models tuned for 4-class data perform equally well on 11-class data, and vice versa. Finally, an ensemble of our models trained without augmentations achieves comparable results to our augmented models.
+AD  - Vilnius Univ, Fac Math & Informat, Inst Comp Sci, Didlaukio 47, LT-08303 Vilnius, Lithuania
+C3  - Vilnius University
+FU  - Google LLC
+FX  - Experiments conducted in this paper were done using Google Cloud and funded by research credits provided by Google LLC. The credits were used to perform model tuning using their Cloud TPU V3-8 resources.
+PU  - VILNIUS UNIV PRESS
+PI  - VILNIUS
+PA  - 9 SAULETEKIO AV, VILNIUS, LITHUANIA
+SN  - 1392-5113
+SN  - 2335-8963
+J9  - NONLINEAR ANAL-MODEL
+JI  - Nonlinear Anal.-Model Control
+PY  - 2026
+VL  - 31
+IS  - 3
+SP  - 544
+EP  - 561
+DO  - 10.15388/namc.2026.31.45923
+WE  - Science Citation Index Expanded (SCI-EXPANDED)
+AN  - WOS:001771205900004
+N1  - Times Cited in Web of Science Core Collection:  2
+Total Times Cited:  2
+Cited Reference Count:  27
+N1  - PRISMA_ID: R004 | Source_DB: Web of Science
+KW  - PRISMA_R004
+UR  - https://doi.org/10.15388/namc.2026.31.45923
+ER  -
+
+TY  - JOUR
+AU  - Sánchez, HD
+AU  - Huertas-Company, M
+AU  - Bernardi, M
+AU  - Tuccillo, D
+AU  - Fischer, JL
+TI  - Improving galaxy morphologies for SDSS with Deep Learning
+T2  - MONTHLY NOTICES OF THE ROYAL ASTRONOMICAL SOCIETY
+LA  - English
+KW  - methods
+KW  - observational catalogues galaxies
+KW  - structure
+KW  - NEURAL-NETWORKS
+KW  - ZOO
+KW  - CLASSIFICATIONS
+KW  - DEPENDENCE
+KW  - EVOLUTION
+KW  - CATALOG
+KW  - NEARBY
+KW  - END
+AB  - We present a morphological catalogue for similar to 670 000 galaxies in the Sloan Digital Sky Survey in two flavours: T-type, related to the Hubble sequence, and Galaxy Zoo 2 (GZ2 hereafter) classification scheme. By combining accurate existing visual classification catalogues with machine learning, we provide the largest and most accurate morphological catalogue up to date. The classifications are obtained with Deep Learning algorithms using Convolutional Neural Networks (CNNs). We use two visual classification catalogues, GZ2 and Nair & Abraham (2010), for training CNNs with colour images in order to obtain T-types and a series of GZ2 type questions (disc/features, edge-on galaxies, bar signature, bulge prominence, roundness, and mergers). We also provide an additional probability enabling a separation between pure elliptical (E) from SO, where the T-type model is not so efficient. For the T-type, our results show smaller offset and scatter than previous models trained with support vector machines. For the GZ2 type questions, our models have large accuracy (>97 per cent), precision and recall values (>90 per cent), when applied to a test sample with the same characteristics as the one used for training. The catalogue is publicly released with the paper.
+AD  - Univ Penn, Dept Phys & Astron, 209 South 33rd St, Philadelphia, PA 19104 USA
+AD  - UPMC Univ Paris 06, Sorbonne Univ, PSL Res Univ, LERMA,Observ Paris,CNRS, F-75014 Paris, France
+AD  - Univ Paris Sorbonne Cite PSC, Univ Paris Denis Diderot, F-75205 Paris 13, France
+AD  - Mines ParisTech, 35 Rue St Honore, F-77305 Fontainebleau, France
+C3  - University of Pennsylvania
+C3  - Centre National de la Recherche Scientifique (CNRS)
+C3  - Sorbonne Universite
+C3  - Universite PSL
+C3  - Observatoire de Paris
+C3  - Universite Paris Cite
+C3  - Universite PSL
+C3  - MINES ParisTech
+FU  - French National Research Agency (ANR) project ASTROBRAIN; UPenn research funds
+FX  - The authors would like to thank the anonymous referee for comments that improved the paper. This work was funded by the French National Research Agency (ANR) project ASTROBRAIN (P.I. MHC) and by UPenn research funds (MB). The authors are also thankful to Google for the gift given to UCSC ('Deep-Learning for Galaxies') which has also greatly contributed to making this work possible. Finally, HDS and MHC would like to thank our UCSC colleagues Sandy Faber, David Koo, Joel Primack for very productive discussions which helped to improve the content of the paper.
+PU  - OXFORD UNIV PRESS
+PI  - OXFORD
+PA  - GREAT CLARENDON ST, OXFORD OX2 6DP, ENGLAND
+SN  - 0035-8711
+SN  - 1365-2966
+J9  - MON NOT R ASTRON SOC
+JI  - Mon. Not. Roy. Astron. Soc.
+DA  - MAY
+PY  - 2018
+VL  - 476
+IS  - 3
+SP  - 3661
+EP  - 3676
+DO  - 10.1093/mnras/sty338
+WE  - Science Citation Index Expanded (SCI-EXPANDED)
+AN  - WOS:000430944100056
+N1  - Times Cited in Web of Science Core Collection:  331
+Total Times Cited:  363
+Cited Reference Count:  45
+N1  - PRISMA_ID: R006 | Source_DB: Web of Science
+KW  - PRISMA_R006
+UR  - https://doi.org/10.1093/mnras/sty338
+ER  -
+
+TY  - JOUR
+AU  - Kolesnikov, I
+AU  - Sampaio, VM
+AU  - de Carvalho, RR
+AU  - Conselice, C
+AU  - Rembold, SB
+AU  - Mendes, CL
+AU  - Rosa, RR
+TI  - Unveiling galaxy morphology through an unsupervised-supervised hybrid approach
+T2  - MONTHLY NOTICES OF THE ROYAL ASTRONOMICAL SOCIETY
+LA  - English
+KW  - methods: observational
+KW  - galaxies: evolution
+KW  - galaxies: photometry
+KW  - galaxies: structure
+AB  - Galaxy morphology offers significant insights into the evolutionary pathways and underlying physics of galaxies. As astronomical data grow with surveys such as Euclid and Vera C. Rubin, there is a need for tools to classify and analyse the vast numbers of galaxies that will be observed. In this work, we introduce a novel classification technique blending unsupervised clustering based on morphological metrics with the scalability of supervised Convolutional Neural Networks. We delve into a comparative analysis between the well-known CAS (Concentration, Asymmetry, and Smoothness) metrics and our newly proposed EGG (Entropy, Gini, and Gradient Pattern Analysis). Our choice of the EGG system stems from its separation-oriented metrics, maximizing morphological class contrast. We leverage relationships between metrics and morphological classes, leading to an internal agreement between unsupervised clustering and supervised classification. Applying our methodology to the Sloan Digital Sky Survey data, we obtain similar to 95 per cent of Overall Accuracy of purely unsupervised classification and when we replicate T-Type and visually classified galaxy catalogues with accuracy of similar to 88 and similar to 89 per cent, respectively, illustrating the method's practicality. Furthermore, the application to Hubble Space Telescope data heralds the potential for unsupervised exploration of a higher redshift range. A notable achievement is our similar to 95 per cent accuracy in unsupervised classification, a result that rivals when juxtaposed with Traditional Machine Learning and closely trails when compared to Deep Learning benchmarks.
+AD  - Inst Nacl Pesquisas Espaciais, BR-12227010 Sao Jose Dos Campos, SP, Brazil
+AD  - Univ Manchester, Jodrell Bank Ctr Astrophys, Oxford Rd, Manchester M13 9PL, England
+AD  - Univ Nottingham, Sch Phys & Astron, Univ Pk, Nottingham NG7 2RD, England
+AD  - Univ Cidade Sao Paulo, NAT, BR-01506000 Sao Paulo, SP, Brazil
+AD  - Univ Fed Santa Maria, BR-97105900 Santa Maria, RS, Brazil
+C3  - Instituto Nacional de Pesquisas Espaciais (INPE)
+C3  - University of Manchester
+C3  - Jodrell Bank Centre for Astrophysics
+C3  - University of Nottingham
+C3  - Universidade Cidade de Sao Paulo
+C3  - Universidade Federal de Santa Maria (UFSM)
+FU  - Coordenaco de Aperfeicoamento de Pessoal de Nivel Superior - Brazil (CAPES) [001]; FAPESP [2020/15245-2, 2020/16243-3]; STFC [ST/X001229/1] Funding Source: UKRI
+FX  - This work was financed in part by the Coordenac & atilde;o de Aperfeicoamento de Pessoal de Nivel Superior - Brazil (CAPES) - Finance Code 001. VMS and RRdC acknowledge the support from FAPESP through the grants 2020/15245-2 and 2020/16243-3, respectively.
+PU  - OXFORD UNIV PRESS
+PI  - OXFORD
+PA  - GREAT CLARENDON ST, OXFORD OX2 6DP, ENGLAND
+SN  - 0035-8711
+SN  - 1365-2966
+J9  - MON NOT R ASTRON SOC
+JI  - Mon. Not. Roy. Astron. Soc.
+DA  - JAN 13
+PY  - 2024
+VL  - 528
+IS  - 1
+SP  - 82
+EP  - 107
+DO  - 10.1093/mnras/stad3934
+C6  - JAN 2024
+WE  - Science Citation Index Expanded (SCI-EXPANDED)
+AN  - WOS:001155775400004
+N1  - Times Cited in Web of Science Core Collection:  12
+Total Times Cited:  12
+Cited Reference Count:  1
+N1  - PRISMA_ID: R018 | Source_DB: Web of Science
+KW  - PRISMA_R018
+UR  - https://doi.org/10.1093/mnras/stad3934
+ER  -
+
+TY  - JOUR
+AU  - Pan, ZR
+AU  - Qiu, B
+AU  - Liu, CX
+AU  - Luo, AL
+AU  - Jiang, X
+AU  - Guo, XY
+TI  - Morphological Classification of Infrared Galaxies Based on WISE
+T2  - RESEARCH IN ASTRONOMY AND ASTROPHYSICS
+LA  - English
+KW  - methods: data analysis
+KW  - infrared: galaxies
+KW  - galaxies: spiral
+KW  - galaxies: elliptical and lenticular
+KW  - cD
+KW  - PHOTOMETRIC REDSHIFTS
+KW  - SDSS
+KW  - IDENTIFICATION
+KW  - IMAGES
+KW  - SCALE
+KW  - GALEX
+AB  - This study introduces a novel convolutional neural network, the WISE Galaxy Classification Network (WGC), for classifying spiral and elliptical galaxies using Wide-field Infrared Survey Explorer (WISE) images. WGC attains an accuracy of 89.03%, surpassing the combined use of K-means or SVM with the Color-Color method in more accurately identifying galaxy morphologies. The enhanced variant, WGC_mag, integrates magnitude parameters with image features, further boosting the accuracy to 89.89%. The research also delves into the criteria for galaxy classification, discovering that WGC primarily categorizes dust-rich images as elliptical galaxies, corresponding to their lower star formation rates, and classifies less dusty images as spiral galaxies. The paper explores the consistency and complementarity of WISE infrared images with SDSS optical images in galaxy morphology classification. The SDSS Galaxy Classification Network (SGC), trained on SDSS images, achieved an accuracy of 94.64%. The accuracy reached 99.30% when predictions from SGC and WGC were consistent. Leveraging the complementarity of features in WISE and SDSS images, a novel variant of a classifier, namely the Multi-band Galaxy Morphology Integrated Classifier, has been developed. This classifier elevates the overall prediction accuracy to 95.39%. Lastly, the versatility of WGC was validated in other data sets. On the HyperLEDA data set, the distinction between elliptical galaxies and Sc, Scd and Sd spiral galaxies was most pronounced, achieving an accuracy of 90%, surpassing the classification results of the Galaxy Zoo 2 labeled WISE data set. This research not only demonstrates the effectiveness of WISE images in galaxy morphology classification but also represents an attempt to integrate multi-band astronomical data to enhance understanding of galaxy structures and evolution.
+AD  - Hebei Univ Technol, Sch Elect & Informat Engn, Tianjin 300401, Peoples R China
+AD  - Chinese Acad Sci, Key Lab Opt Astron, Natl Astron Observ, Beijing 100101, Peoples R China
+C3  - Hebei University of Technology
+C3  - Chinese Academy of Sciences
+C3  - National Astronomical Observatory, CAS
+C3  - Yunnan Astronomical Observatory, NAOC, CAS
+FU  - Joint Research Fund in Astronomy, National Natural Science Foundation of China (NSFC) [U1931134]; Natural Science Foundation of Hebei [A2020202001]; Natural Science Foundation of Tianjin Municipality [22JCYBJC00410]
+FX  - This work is supported by the Joint Research Fund in Astronomy, National Natural Science Foundation of China (NSFC, grant No. U1931134), the Natural Science Foundation of Hebei, A2020202001, and the Natural Science Foundation of Tianjin Municipality, 22JCYBJC00410.
+PU  - IOP Publishing Ltd
+PI  - BRISTOL
+PA  - TEMPLE CIRCUS, TEMPLE WAY, BRISTOL BS1 6BE, ENGLAND
+SN  - 1674-4527
+SN  - 2397-6209
+J9  - RES ASTRON ASTROPHYS
+JI  - Res. Astron. Astrophys.
+DA  - APR 1
+PY  - 2024
+VL  - 24
+IS  - 4
+C7  - 045020
+DO  - 10.1088/1674-4527/ad2ac1
+WE  - Science Citation Index Expanded (SCI-EXPANDED)
+AN  - WOS:001204271600001
+N1  - Times Cited in Web of Science Core Collection:  3
+Total Times Cited:  6
+Cited Reference Count:  38
+N1  - PRISMA_ID: R021 | Source_DB: Web of Science
+KW  - PRISMA_R021
+UR  - https://doi.org/10.1088/1674-4527/ad2ac1
+ER  -
+
+TY  - JOUR
+AU  - Cavanagh, MK
+AU  - Bekki, K
+AU  - Groves, BA
+TI  - Morphological classification of galaxies with deep learning: comparing 3-way and 4-way CNNs
+T2  - MONTHLY NOTICES OF THE ROYAL ASTRONOMICAL SOCIETY
+LA  - English
+KW  - methods: miscellaneous
+KW  - galaxies: general
+KW  - NEURAL-NETWORKS
+KW  - DATA RELEASE
+KW  - ZOO
+KW  - SDSS
+AB  - Classifying the morphologies of galaxies is an important step in understanding their physical properties and evolutionary histories. The advent of large-scale surveys has hastened the need to develop techniques for automated morphological classification. We train and test several convolutional neural network (CNN) architectures to classify the morphologies of galaxies in both a 3-class (elliptical, lenticular, and spiral) and a 4-class (+irregular/miscellaneous) schema with a data set of 14034 visually classified SDSS images. We develop a new CNN architecture that outperforms existing models in both 3-way and 4-way classifications, with overall classification accuracies of 83 and 81 per cent, respectively. We also compare the accuracies of 2-way/binary classifications between all four classes, showing that ellipticals and spirals are most easily distinguished (>98 per cent accuracy), while spirals and irregulars are hardest to differentiate (78 per cent accuracy). Through an analysis of all classified samples, we find tentative evidence that misclassifications are physically meaningful, with lenticulars misclassified as ellipticals tending to be more massive, among other trends. We further combine our binary CNN classifiers to perform a hierarchical classification of samples, obtaining comparable accuracies (81 per cent) to the direct 3-class CNN, but considerably worse accuracies in the 4-way case (65 per cent). As an additional verification, we apply our networks to a small sample of Galaxy Zoo images, obtaining accuracies of 92, 82, and 77 per cent for the binary, 3-way, and 4-way classifications, respectively.
+AD  - Univ Western Australia, ICRAR M468, 35 Stirling Hwy, Crawley, WA 6009, Australia
+AD  - Australian Natl Univ, Res Sch Astron & Astrophys RSAA, Canberra, ACT 2611, Australia
+C3  - University of Western Australia
+C3  - Australian National University
+FU  - Australian Government Research Training Program Scholarship at The University of Western Australia
+FX  - We are thankful for the detailed and constructive feedback from the anonymous referee that helped to improve this paper. This research made use of the KERAS deep learning interface (Chollet et al. 2015) and the TENSORFLOW machine learning library (see https://www.tensorflow.org/).We acknowledge ICRAR for providing the necessary compute resources to carry out this research via its Hyades GPU cluster. MKC acknowledges the financial support of an Australian Government Research Training Program Scholarship at The University of Western Australia.
+PU  - OXFORD UNIV PRESS
+PI  - OXFORD
+PA  - GREAT CLARENDON ST, OXFORD OX2 6DP, ENGLAND
+SN  - 0035-8711
+SN  - 1365-2966
+J9  - MON NOT R ASTRON SOC
+JI  - Mon. Not. Roy. Astron. Soc.
+DA  - SEP
+PY  - 2021
+VL  - 506
+IS  - 1
+SP  - 659
+EP  - 676
+DO  - 10.1093/mnras/stab1552
+C6  - JUL 2021
+WE  - Science Citation Index Expanded (SCI-EXPANDED)
+AN  - WOS:000703918800043
+N1  - Times Cited in Web of Science Core Collection:  48
+Total Times Cited:  60
+Cited Reference Count:  57
+N1  - PRISMA_ID: R023 | Source_DB: Web of Science
+KW  - PRISMA_R023
+UR  - https://doi.org/10.1093/mnras/stab1552
+ER  -
+
+TY  - JOUR
+AU  - Huertas-Company, M
+AU  - Rodriguez-Gomez, V
+AU  - Nelson, D
+AU  - Pillepich, A
+AU  - Bottrell, C
+AU  - Bernardi, M
+AU  - Domínguez-Sánchez, H
+AU  - Genel, S
+AU  - Palunor, R
+AU  - Snyder, GF
+AU  - Vogelsberger, M
+TI  - The Hubble Sequence at z ∼ 0 in the IllustrisTNG simulation with deep learning
+T2  - MONTHLY NOTICES OF THE ROYAL ASTRONOMICAL SOCIETY
+LA  - English
+KW  - galaxies: abundances
+KW  - galaxies: formation
+KW  - galaxies: photometry
+KW  - DIGITAL SKY SURVEY
+KW  - SIZE-LUMINOSITY RELATIONS
+KW  - STELLAR MASS FUNCTIONS
+KW  - GALAXY MORPHOLOGY
+KW  - EVOLUTION
+KW  - DEPENDENCE
+KW  - PROJECT
+KW  - MATTER
+KW  - COLOR
+KW  - CLASSIFICATIONS
+AB  - We analyse the optical morphologies of galaxies in the IllustrisTNG simulation at z similar to 0 with a convolutional neural network trained on visual morphologies in the Sloan Digital Sky Survey. We generate mock SDSS images of a mass complete sample of similar to 12 000 galaxies in the simulation using the radiative transfer code SKIRT and include PSF and noise to match the SDSS r-band properties. The images are then processed through the exact same neural network used to estimate SDSS morphologies to classify simulated galaxies in four morphological classes (E, S0/a, Sab, Scd). The CNN model classifies simulated galaxies in one of the four main classes with the same uncertainty as for observed galaxies. The mass-size relations of the simulated galaxies divided by morphological type also reproduce well the slope and the normalization of observed relations which confirms a reasonable diversity of optical morphologies in the TNG suite. However we find a weak correlation between optical morphology and Sersic index in the TNG suite as opposed to SDSS which might require further investigation. The stellar mass functions (SMFs) decomposed into different morphologies still show some discrepancies with observations especially at the high-mass end. We find an overabundance of late-type galaxies (similar to 50 per cent versus similar to 20 per cent) at the high-mass end [log(M-*/M-circle dot) > 11] of the SMF as compared to observations according to the CNN classifications and a lack of S0 galaxies (similar to 20 per cent versus similar to 40 per cent) at intermediate masses. This work highlights the importance of detailed comparisons between observations and simulations in comparable conditions.
+AD  - Univ La Laguna, IAC, Dept Astrofis, E-38200 San Cristobal la Laguna, Spain
+AD  - Univ Paris Diderot, CNRS, Observ Paris, LERMA,PSL, F-75013 Paris, France
+AD  - Univ Nacl Autonoma Mexico, Inst Radioastron & Astrofis, Apdo Postal 72-3, Morelia 58089, Michoacan, Mexico
+AD  - Max Planck Inst Astrophys, Karl Schwanschild Str 1, D-85741 Garching, Germany
+AD  - Max Planck Inst Astron, Konigstuhl 17, D-69117 Heidelberg, Germany
+AD  - Univ Victoria, Dept Phys & Astron, Victoria, BC V8P 1A1, Canada
+AD  - Univ Penn, Dept Phys & Astron, Philadelphia, PA 19104 USA
+AD  - Flatiron Inst, Ctr Computat Astrophys, 162 Fifth Ave, New York, NY 10010 USA
+AD  - Columbia Univ, Columbia Astrophys Lab, 550 West 120th St, New York, NY 10027 USA
+AD  - Heidelberg Inst Theoret Studies, Schloss Wolfsbrunnenweg 35, D-69118 Heidelberg, Germany
+AD  - Space Telescope Sci Inst, 3700 San Martin Dr, Baltimore, MD 21218 USA
+AD  - MIT, Dept Phys, Kavli Inst Astrophys & Space Res, Cambridge, MA 02139 USA
+C3  - Instituto de Astrofisica de Canarias
+C3  - Universidad de la Laguna
+C3  - Centre National de la Recherche Scientifique (CNRS)
+C3  - Sorbonne Universite
+C3  - Universite PSL
+C3  - Universite Paris Cite
+C3  - Observatoire de Paris
+C3  - Universidad Nacional Autonoma de Mexico
+C3  - Max Planck Society
+C3  - Max Planck Institute for Astronomy
+C3  - Max Planck Society
+C3  - University of Victoria
+C3  - University of Pennsylvania
+C3  - Simons Foundation
+C3  - Flatiron Institute
+C3  - Columbia University
+C3  - Heidelberg Institute for Theoretical Studies
+C3  - Space Telescope Science Institute
+C3  - Massachusetts Institute of Technology (MIT)
+FU  - Google Faculty Award
+FX  - The authors thank the anonymous referee for his/her very constructive report which helped improving the work. MHC acknowledges support from the Google Faculty Award delivered to Prof. Joel Primack which enabled the first discussions about this project at the University of California Santa Cruz.
+PU  - OXFORD UNIV PRESS
+PI  - OXFORD
+PA  - GREAT CLARENDON ST, OXFORD OX2 6DP, ENGLAND
+SN  - 0035-8711
+SN  - 1365-2966
+J9  - MON NOT R ASTRON SOC
+JI  - Mon. Not. Roy. Astron. Soc.
+DA  - OCT
+PY  - 2019
+VL  - 489
+IS  - 2
+SP  - 1859
+EP  - 1879
+DO  - 10.1093/mnras/stz2191
+WE  - Science Citation Index Expanded (SCI-EXPANDED)
+AN  - WOS:000489298100028
+N1  - Times Cited in Web of Science Core Collection:  81
+Total Times Cited:  91
+Cited Reference Count:  63
+N1  - PRISMA_ID: R025 | Source_DB: Web of Science
+KW  - PRISMA_R025
+UR  - https://doi.org/10.1093/mnras/stz2191
+ER  -
+
+TY  - JOUR
+AU  - Huang, X
+AU  - Li, R
+AU  - Gao, L
+AU  - Chen, LQ
+AU  - Li, H
+AU  - Mu, HJ
+AU  - Su, H
+AU  - Zhong, FC
+AU  - Yi, ZP
+AU  - Cao, XY
+AU  - Li, R
+AU  - Feng, HC
+AU  - Napolitano, NN
+AU  - Dong, Y
+AU  - Deng, YD
+AU  - Li, SH
+AU  - Jiao, K
+TI  - Morphology Classification for Galaxies in the Kilo Degree Survey Using a Label-efficient Self-supervised Learning Framework
+T2  - ASTROPHYSICAL JOURNAL SUPPLEMENT SERIES
+LA  - English
+KW  - CONVOLUTIONAL NEURAL-NETWORKS
+KW  - DIGITAL SKY SURVEY
+KW  - STRUCTURAL PARAMETERS
+KW  - GINI COEFFICIENT
+KW  - STAR-FORMATION
+KW  - DATA RELEASE
+KW  - EVOLUTION
+KW  - ASYMMETRY
+KW  - III.
+KW  - ZOO
+AB  - Galaxy morphology classification is fundamental to understanding galaxy formation and evolution. The advent of large-scale sky surveys has produced an unprecedented volume of galaxy images, making traditional manual classification impractical. Although supervised deep learning can achieve high accuracy, it requires large labeled datasets that are time-consuming to construct. In contrast, unsupervised methods often show limited classification performance. To address this limitation, we propose a label-efficient self-supervised learning framework for galaxy morphology classification. Our method first learns robust morphological representations from 305,583 unlabeled KiDS galaxy images through contrastive learning, and then trains a classifier using only 5000 human-labeled images. The classifier separates galaxies into five categories: elliptical, spiral, lenticular-disk, irregular, and "other." Using a ResNet-50 model with a crop size of 64 & times; 64 pixels, our approach achieves an overall test accuracy of up to 91.0% (90.5% +/- 0.2% on average) on the human-classified catalog. The corresponding F1 scores for elliptical, spiral, irregular, lenticular-disk, and "other" galaxies are 0.96, 0.86, 0.86, 0.95, and 0.92, respectively. We apply this pipeline to the Kilo-Degree Survey Data Release 5 and produce a publicly available morphology catalog of 310,583 galaxies. This is the first morphology catalog for KiDS galaxies and provides a valuable resource for future studies of galaxy evolution. Our results show that self-supervised learning can substantially reduce the need for manual labels while maintaining high classification accuracy, making it a promising and scalable approach for automated galaxy morphology classification in the era of large-scale surveys.
+AD  - Zhengzhou Univ, Inst Astrophys, Sch Phys, Zhengzhou 450001, Peoples R China
+AD  - Beijing Normal Univ, Sch Phys & Astron, Beijing 100875, Peoples R China
+AD  - Univ Federico II, Dept Phys E Pancini, Via Cinthia 6, I-80126 Naples, Italy
+AD  - Sun Yat sen Univ, Sch Phys & Astron, Zhuhai Campus, 2 Daxue Rd, Zhuhai, Peoples R China
+AD  - Shandong Univ, Sch Mech Elect & Informat Engn, Jinan, Peoples R China
+AD  - Chinese Acad Sci, Yunnan Observ, Kunming 650216, Yunnan, Peoples R China
+AD  - Xian Jiaotong Liverpool Univ, Sch Math & Phys, Suzhou 215123, Peoples R China
+C3  - Zhengzhou University
+C3  - Beijing Normal University
+C3  - University of Naples Federico II
+C3  - Sun Yat Sen University
+C3  - Shandong University
+C3  - Chinese Academy of Sciences
+C3  - Yunnan Astronomical Observatory, NAOC, CAS
+C3  - Xi'an Jiaotong-Liverpool University
+FU  - MOST divided by National Natural Science Foundation of China (NSFC) [12673015]
+FX  - This work is supported by the National Natural Science Foundation of China (grant No. 12588202) and the China Manned Space Program via grant No. CMS-CSST-2025-A03. R.L. acknowledges the National Natural Science Foundation of China (No. 12673015) and the Natural Science Foundation of Henan Province of China (grant No. 252300423008). This work is based on data obtained from the ESO Science Archive Facility (K. Kuijken 2015; A. Edge 2013), and on data products produced by the KiDS consortium. The KiDS production team acknowledges support from the Deutsche Forschungsgemeinschaft, ERC, NOVA, and NWO-M grants; Target; the University of Padova, and the University Federico II (Naples). The authors acknowledge the use of ChatGPT and Gemini for assistance with English language editing and manuscript refinement.
+PU  - IOP Publishing Ltd
+PI  - Bristol
+PA  - No.2 The Distillery, Glassfields, Avon Street, Bristol, ENGLAND
+SN  - 0067-0049
+SN  - 1538-4365
+J9  - ASTROPHYS J SUPPL S
+JI  - Astrophys. J. Suppl. Ser.
+DA  - OCT 1
+PY  - 2026
+VL  - 286
+IS  - 2
+C7  - 78
+DO  - 10.3847/1538-4365/aea210
+WE  - Science Citation Index Expanded (SCI-EXPANDED)
+AN  - WOS:001897008000001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  73
+N1  - PRISMA_ID: R027 | Source_DB: Web of Science
+KW  - PRISMA_R027
+UR  - https://doi.org/10.3847/1538-4365/aea210
+ER  -
+
+TY  - JOUR
+AU  - Gharat, S
+AU  - Dandawate, Y
+TI  - Galaxy classification: a deep learning approach for classifying Sloan Digital Sky Survey images
+T2  - MONTHLY NOTICES OF THE ROYAL ASTRONOMICAL SOCIETY
+LA  - English
+KW  - methods: miscellaneous
+KW  - techniques: image processing
+KW  - Galaxy: structure
+KW  - galaxies: general
+KW  - MORPHOLOGICAL CLASSIFICATION
+KW  - ZOO
+KW  - GRADIENT
+KW  - CATALOG
+AB  - In recent decades, large-scale sky surveys such as Sloan Digital Sky Survey (SDSS) have resulted in generation of tremendous amount of data. The classification of this enormous amount of data by astronomers is time consuming. To simplify this process, in 2007 a volunteer-based citizen science project called 'Galaxy Zoo' was introduced, which has reduced the time for classification by a good extent. However, in this modern era of deep learning, automating this classification task is highly beneficial as it reduces the time for classification. For the last few years, many algorithms have been proposed which happen to do a phenomenal job in classifying galaxies into multiple classes. But all these algorithms tend to classify galaxies into less than six classes. However, after considering the minute information which we know about galaxies, it is necessary to classify galaxies into more than eight classes. In this study, a neural network model is proposed so as to classify SDSS data into 10 classes from an extended Hubble Tuning Fork. Great care is given to disc edge and disc face galaxies, distinguishing between a variety of substructures and minute features which are associated with each class. The proposed model consists of convolution layers to extract features making this method fully automatic. The achieved test accuracy is 84.73 per cent which happens to be promising after considering such minute details in classes. Along with convolution layers, the proposed model has three more layers responsible for classification, which makes the algorithm consume less time.
+AD  - Vishwakarma Inst Informat Technol, Dept Elect & Telecommun, Pune 411048, Maharashtra, India
+PU  - OXFORD UNIV PRESS
+PI  - OXFORD
+PA  - GREAT CLARENDON ST, OXFORD OX2 6DP, ENGLAND
+SN  - 0035-8711
+SN  - 1365-2966
+J9  - MON NOT R ASTRON SOC
+JI  - Mon. Not. Roy. Astron. Soc.
+DA  - MAR 3
+PY  - 2022
+VL  - 511
+IS  - 4
+SP  - 5120
+EP  - 5124
+DO  - 10.1093/mnras/stac457
+WE  - Science Citation Index Expanded (SCI-EXPANDED)
+AN  - WOS:000763654400015
+N1  - Times Cited in Web of Science Core Collection:  16
+Total Times Cited:  20
+Cited Reference Count:  51
+N1  - PRISMA_ID: R047 | Source_DB: Web of Science
+KW  - PRISMA_R047
+UR  - https://doi.org/10.1093/mnras/stac457
+ER  -
+
+TY  - JOUR
+AU  - Variawa, MZ
+AU  - Van Zyl, TL
+AU  - Woolway, M
+TI  - Transfer Learning and Deep Metric Learning for Automated Galaxy Morphology Representation
+T2  - IEEE ACCESS
+LA  - English
+KW  - Predictive models
+KW  - Measurement
+KW  - Training
+KW  - Spirals
+KW  - Data models
+KW  - Transfer learning
+KW  - Deep learning
+KW  - Deep metric learning
+KW  - galaxy classification
+KW  - transfer learning
+KW  - crowd-sourced labels
+KW  - CITIZEN SCIENCE DATA
+KW  - IMAGE CLASSIFICATION
+AB  - Galaxy morphology characterisation is an important area of study, as the type and formation of galaxies offer insights into the origin and evolution of the universe. Owing to the increased availability of images of galaxies, scientists have turned to crowd-sourcing to automate the process of instance labelling. However, research has shown that using crowd-sourced labels for galaxy classification comes with many pitfalls. An alternative approach to galaxy classification is metric learning. Metric learning allows for improved representations for classification, anomaly detection, information retrieval, clustering and dimensionality reduction. Understanding the implications of this approach regarding crowd-sourced labels is of paramount importance if scientists intend to continue using them. This paper compares metric learning and classification models trained or fine-tuned on both the crowd-sourced Galaxy Zoo 2 (GZ2-H) dataset and expertly labelled EFIGI catalogue. The study uses the Revised Shapley-Ames (RSA) catalogue of bright galaxies, also labelled by experts, as an unseen test set. The RSA catalogue allows for an accurate comparison of the performance of the models at predicting the Hubble types of galaxies. The classification accuracy for the crowd-sourced and expert models indicated that the models are comparable on the surface. However, using alternative metrics, the results show that the models trained on the expert dataset outperformed the model trained on the crowd-sourced data in terms of actual vs predicted labels. Further, the results show that fine-tuning a model pre-trained on crowd-sourced data can outperform the state-of-the-art in galaxy characterisation. The models trained to predict the Hubble types of galaxies are better when fine-tuned using the Proxy-NCA and Normalised-Softmax loss functions than with other pairwise losses. The Normalised-Softmax loss yielded the best overall 9-class models with accuracies at 30.88% (GZ2-H) and 30.05% (EFIGI) and MAP values of 0.3483 (GZ2-H) and 0.3889. The Proxy-NCA loss produced the second-best overall 9-class models with accuracies at 30.33% (GZ2-H) and 20.03% (EFIGI) and MAP values of 0.3577 (GZ2-H) and 0.3917 (EFIGI). Finally, the paper highlights the need for caution when utilising crowd-sourced labels; however, it argues that transfer learning from crowd-sourced labelled data to expert-labelled data can still lead to significant improvements.
+AD  - Univ Johannesburg, Inst Intelligent Syst, ZA-2006 Johannesburg, South Africa
+AD  - Univ Johannesburg, Fac Engn & Built Environm, ZA-2006 Johannesburg, South Africa
+C3  - University of Johannesburg
+C3  - University of Johannesburg
+FU  - Nedbank Research Chair
+FX  - This work was supported in part by Nedbank Research Chair.
+PU  - IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI  - PISCATAWAY
+PA  - 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN  - 2169-3536
+J9  - IEEE ACCESS
+JI  - IEEE Access
+PY  - 2022
+VL  - 10
+SP  - 19539
+EP  - 19550
+DO  - 10.1109/ACCESS.2022.3150881
+WE  - Science Citation Index Expanded (SCI-EXPANDED)
+AN  - WOS:000838363700001
+N1  - Times Cited in Web of Science Core Collection:  7
+Total Times Cited:  10
+Cited Reference Count:  47
+N1  - PRISMA_ID: R052 | Source_DB: Web of Science
+KW  - PRISMA_R052
+UR  - https://doi.org/10.1109/access.2022.3150881
+ER  -
+
+TY  - JOUR
+TI  - SDSS-IV MaNGA PyMorph Photometric and Deep Learning Morphological Catalogues and implications for bulge properties and stellar angular momentum
+AU  - Fischer, J.-L.
+AU  - Domínguez Sánchez, H.
+AU  - Bernardi, M.
+AD  - AA(University of Pennsylvania, Department of Physics), AB(University of Pennsylvania, Department of Physics), AC(University of Pennsylvania, Department of Physics)
+JO  - Monthly Notices of the Royal Astronomical Society
+VL  - 483
+Y1  - 2019/02/1
+SP  - 2057
+EP  - 2077
+KW  - galaxies: fundamental parameters
+KW  - galaxies: photometry
+KW  - galaxies: structure
+KW  - Astrophysics - Astrophysics of Galaxies
+KW  - Astrophysics - Cosmology and Nongalactic Astrophysics
+UR  - https://scixplorer.org/abs/2019MNRAS.483.2057F
+N2  - We describe the Sloan Digital Sky Survey IV (SDSS-IV) MaNGA (Mapping Nearby Galaxies at Apache Point Observatory) PyMorph Photometric (MPP-VAC) and MaNGA Deep Learning Morphology (MDLM-VAC) Value Added Catalogues. The MPP-VAC provides photometric parameters from Sérsic and Sérsic + Exponential fits to the 2D surface brightness profiles of the MaNGA Data Release 15 (DR15) galaxy sample. Compared to previous PYMORPH analyses of SDSS imaging, our analysis of the MaNGA DR15 incorporates three improvements: the most recent SDSS images; modified criteria for determining bulge-to-disc decompositions; and the fits in MPP-VAC have been eye-balled, and re-fit if necessary, for additional reliability. A companion catalogue, the MDLM-VAC, provides Deep Learning-based morphological classifications for the same galaxies. The MDLM-VAC includes a number of morphological properties (e.g. a TType, and a finer separation between elliptical and S0 galaxies). Combining the MPP- and MDLM-VACs allows to show that the MDLM morphological classifications are more reliable than previous work. It also shows that single-Sérsic fits to late- and early-type galaxies are likely to return Sérsic indices of n ≤ 2 and ≥4, respectively, and this correlation between n and morphology extends to the bulge component as well. While the former is well known, the latter contradicts some recent work suggesting little correlation between n-bulge and morphology. Combining both VACs with MaNGA's spatially resolved spectroscopy allows us to study how the stellar angular momentum depends on morphological type. We find correlations between stellar kinematics, photometric properties, and morphological type even though the spectroscopic data played no role in the construction of the MPP- and MDLM-VACs.
+PB  - OUP
+DO  - 10.1093/mnras/sty3135
+C1  - eprint: arXiv:1811.02580
+SN  - 0035-8711
+N1  - PRISMA_ID: R061 | Source_DB: NASA ADS
+KW  - PRISMA_R061
+ER  -
+
+TY  - JOUR
+TI  - SDSS-IV DR17: final release of MaNGA PyMorph photometric and deep-learning morphological catalogues
+AU  - Domínguez Sánchez, H.
+AU  - Margalef, B.
+AU  - Bernardi, M.
+AU  - Huertas-Company, M.
+AD  - AA(Institute of Space Studies, Catalona; Institute of Space Studies, Catalona), AB(University of Pennsylvania, Department of Physics), AC(University of Pennsylvania, Department of Physics), AD(Laboratoire d'Etudes du Rayonnement de la Matiere en Astrophysique; Universite de Paris Diderot (Paris VII), France; Astrophysical Institute of the Canaries; University of La Laguna, Department of Astrophysics)
+JO  - Monthly Notices of the Royal Astronomical Society
+VL  - 509
+Y1  - 2022/01/1
+SP  - 4024
+EP  - 4036
+KW  - catalogues
+KW  - surveys
+KW  - galaxies: disc
+KW  - galaxies: elliptical
+KW  - lenticular
+KW  - cD
+KW  - galaxies: photometry
+KW  - galaxies: structure
+KW  - Astrophysics - Astrophysics of Galaxies
+KW  - Astrophysics - Instrumentation and Methods for Astrophysics
+UR  - https://scixplorer.org/abs/2022MNRAS.509.4024D
+N2  - We present the MaNGA PyMorph photometric Value Added Catalogue (MPP-VAC-DR17) and the MaNGA Deep Learning Morphological VAC (MDLM-VAC-DR17) for the final data release of the MaNGA survey, which is part of the SDSS Data Release 17 (DR17). The MPP-VAC-DR17 provides photometric parameters from Sérsic and Sérsic+Exponential fits to the two-dimensional surface brightness profiles of the MaNGA DR17 galaxy sample in the g, r, and i bands (e.g. total fluxes, half-light radii, bulge-disc fractions, ellipticities, position angles, etc.). The MDLM-VAC-DR17 provides deep-learning-based morphological classifications for the same galaxies. The MDLM-VAC-DR17 includes a number of morphological properties, for example, a T-Type, a finer separation between elliptical and S0, as well as the identification of edge-on and barred galaxies. While the MPP-VAC-DR17 simply extends the MaNGA PyMorph photometric VAC published in the SDSS Data Release 15 (MPP-VAC-DR15) to now include galaxies that were added to make the final DR17, the MDLM-VAC-DR17 implements some changes and improvements compared to the previous release (MDLM-VAC-DR15): Namely, the low end of the T-Types is better recovered in this new version. The catalogue also includes a separation between early or late type, which classifies the two populations in a complementary way to the T-Type, especially at the intermediate types (-1 < T-Type < 2), where the T-Type values show a large scatter. In addition, k-fold-based uncertainties on the classifications are also provided. To ensure robustness and reliability, we have also visually inspected all the images. We describe the content of the catalogues and show some interesting ways in which they can be combined.
+PB  - OUP
+DO  - 10.1093/mnras/stab3089
+C1  - eprint: arXiv:2110.10694
+SN  - 0035-8711
+N1  - PRISMA_ID: R063 | Source_DB: NASA ADS
+KW  - PRISMA_R063
+ER  -
+
+TY  - CONF
+TI  - Revisiting the SFR-Mass relation at z = 0 with detailed deep learning based morphologies
+AU  - Domínguez Sánchez, H.
+AU  - Bernardi, M.
+AU  - Huertas-Company, M.
+JO  - Memorie della Societa Astronomica Italiana
+VL  - 94
+Y1  - 2023/01/1
+SP  - 82
+KW  - Astrophysics - Astrophysics of Galaxies
+UR  - https://scixplorer.org/abs/2023MmSAI..94c..82D
+N2  - Galaxy morphology is a key parameter in galaxy evolution studies. The enormous number of galaxies which current and future surveys will observe demand of automated methods for morphological classification. Supervised learning techniques have been successfully used for the morphological classification of galaxies from different datasets, including Sloan Digital Sky Survey (SDSS), Mapping Galaxies with Apache Point Observatory (MaNGA) or Dark Energy Survey (DES). With these proceedings, we release the morphological catalogue for a sample of 670,000 SDSS galaxies based on the deep learning models trained on SDSS RGB images with morphological labels from human-based classification catalogues. The released catalogue includes binary classifications (early-type versus late-type, elliptical versus lenticular, identification of edge-on and barred galaxies) plus a T-Type. The classifications also include k-fold based uncertainties. This is, as of today, the largest catalogue including a T-Type classification. As an example of the scientific potential of this classification, we show how the location of the galaxies in the star formation - stellar mass plane (SFR-M$^{*}$) depends on morphology. This is the first time the SFR-M$^{*}$ relation is combined with T-Type information for such a large sample of galaxies.
+DO  - 10.36116/MEMSAIT_94N3.2023.82
+C1  - eprint: arXiv:2302.12265
+SN  - 0037-8720
+N1  - PRISMA_ID: R100 | Source_DB: NASA ADS
+KW  - PRISMA_R100
+ER  -
+
+TY  - JOUR
+TI  - Galaxy Morphology Classification Based on DenseNet-SE4 Algorithm
+AU  - Mao, Yu
+AU  - Tu, Liangping
+AU  - Xu, Zhenyang
+AU  - Jiang, Yue
+AU  - Zheng, Mingyu
+AD  - AA(University of Science and Technology Liaoning, China), AB(University of Science and Technology Liaoning, China; -), AC(University of Science and Technology Liaoning, China), AD(University of Science and Technology Liaoning, China), AE(University of Science and Technology Liaoning, China)
+JO  - Research in Astronomy and Astrophysics
+VL  - 25
+Y1  - 2025/08/1
+SP  - 085010
+KW  - methods: data analysis
+KW  - techniques: image processing
+KW  - galaxies: general
+UR  - https://scixplorer.org/abs/2025RAA....25h5010M
+N2  - As massive amounts of image data are generated by large-scale sky survey projects, the importance of research on the morphological classification of galaxy images is growing increasingly. Deep learning, with the capability of automatic feature extraction, exhibits remarkable performance in image classification algorithms. In the past, most of the excellent algorithm models proposed by astronomers focused on the classification of major categories and often ignored the subtle differences between galaxy categories. For this purpose, based on the DenseNet-121 model, this paper attempts to introduce a variety of improvement strategies such as dynamic multi-scale convolution, learnable grouped convolution, and the squeeze-and-excitation module to optimize the performance of the model. After numerous exhaustive experimental comparisons, the DenseNet-SE4 network with excellent performance is proposed. Subsequently, we conduct comparative experiments between this network and multiple advanced convolutional models on the data set consisting of Galaxy10 DECaLS and GZD-5. We select the data of eight galaxy categories with similar morphologies, such as round smooth galaxies and barred spiral galaxies, to comprehensively test the classification ability of the model. The experimental results illustrate that the DenseNet-SE4 network achieves an accuracy of 88.96%, a precision of 89.00%, a recall rate of 89.44%, and an F1-score of 89.21% on the test set, thus it has reached the highest level among the eight comparison algorithms. Moreover, the model was tested on data within different redshift intervals, demonstrating good robustness. Finally, the visualization method was employed to further validate the effectiveness and rationality of the DenseNet-SE4 network.
+PB  - IOP
+DO  - 10.1088/1674-4527/ade22c
+SN  - 1674-4527
+N1  - PRISMA_ID: R105 | Source_DB: NASA ADS
+KW  - PRISMA_R105
+ER  -
+
+TY  - JOUR
+TI  - From Detection to Parameters Estimation: A Pipeline for SDSS Photometric Images
+AU  - Mao, Yu
+AU  - Tu, Liangping
+AU  - Yan, Chaoran
+AU  - Zhao, Chenying
+AU  - Miao, Jiawei
+AU  - Jiang, Yue
+AU  - Xu, Zhengyang
+AU  - Zheng, Mingyu
+AD  - AA(University of Science and Technology Liaoning, China), AB(University of Science and Technology Liaoning, China; -), AC(University of Science and Technology Liaoning, China), AD(University of Science and Technology Liaoning, China), AE(University of Science and Technology Liaoning, China), AF(University of Science and Technology Liaoning, China), AG(University of Science and Technology Liaoning, China), AH(University of Science and Technology Liaoning, China)
+JO  - Research in Astronomy and Astrophysics
+VL  - 25
+Y1  - 2025/11/1
+SP  - 115010
+KW  - methods: data analysis
+KW  - techniques: image processing
+KW  - Galaxy: general
+UR  - https://scixplorer.org/abs/2025RAA....25k5010M
+N2  - Against the backdrop of massive sky survey data, the automated detection, classification, and parameter computation of targets have emerged as critical areas demanding urgent breakthroughs. However, in detection and classification tasks, model accuracy is often constrained by issues such as small target sizes and insufficient feature information. To address this challenge, we innovatively constructs a fully automated astronomical image analysis pipeline that combines point source detection and classification, galaxy morphological classification, and parameter computation, forming an end-to-end solution. This pipeline achieves automated detection and morphological classification of both point sources and extended sources, and it is also able to compute the basic parameters of galaxy targets. The pipeline first accomplishes the detection and localization of target sources using the YOLOv9 model, and then leverages the optimized ResNet-AE model to initially categorize the detected targets into three major classes: stars, quasars, and galaxies. To tackle the problem of small sizes in some galaxy targets, we filtered out samples with larger sizes and distinct contours. Drawing on morphological characteristics, these samples were further classified into six categories via the DenseNet-SE4 model: barred spiral galaxies, cigar galaxies, elliptical galaxies, intermediate galaxies, spiral galaxies, and irregular galaxies. Following this classification, parameter computation was conducted on the targets. Experimental results show that the detection model has achieved better performance than previous studies, with a mean average precision of 85.20% at Intersection over Union values ranging from 0.5 to 0.95. Both classification models also reached an accuracy of over 85% on the test set. Compared with classical CNN networks, these two classification models boast higher precision, and the computation of target parameters has also yielded reliable outcomes. Experiments verify that this pipeline can act as a supplementary tool for astronomical image processing and be applied to data mining and analysis work in sky surveys.
+PB  - IOP
+DO  - 10.1088/1674-4527/ae0014
+SN  - 1674-4527
+N1  - PRISMA_ID: R112 | Source_DB: NASA ADS
+KW  - PRISMA_R112
+ER  -
+
+TY  - JOUR
+TI  - Automatic classification of galaxy morphology based on the RegNetX-CBAM3 algorithm
+AU  - Li, Juan
+AU  - Tu, Liangping
+AU  - Gao, Xiang
+AU  - Li, Xin
+AU  - Zhong, Zhengdi
+AU  - Feng, Xueqi
+AD  - AA(University of Science and Technology Liaoning, China), AB(University of Science and Technology Liaoning, China; -), AC(University of Science and Technology Liaoning, China), AD(University of Science and Technology Liaoning, China), AE(University of Science and Technology Liaoning, China), AF(University of Science and Technology Liaoning, China)
+JO  - Monthly Notices of the Royal Astronomical Society
+VL  - 517
+Y1  - 2022/11/1
+SP  - 808
+EP  - 824
+KW  - methods: data analysis
+KW  - techniques: image processing
+KW  - galaxies: general
+UR  - https://scixplorer.org/abs/2022MNRAS.517..808L
+N2  - This paper focuses on the automatic classification of galaxy morphology based on deep learning. Through applying a variety of improvement strategies and comparing the results of a large number of experiments, an algorithm named RegNetX-CBAM3 with good performance is proposed to implement the task of automatic classification of galaxy morphology. The RegNetX-CBAM3 algorithm is applied along with many other popular neural networks in the data set consisting of the Extraction de Formes Idéalisées de Galaxies en Imagerie (EFIGI) catalogue and Galaxy Zoo 2 (GZ2), and there are the following seven types of the galaxy morphology in this data set: lenticular, barred spiral, spiral, completely round smooth, in-between smooth, cigar-shaped smooth, and irregular, respectively. Experimental results show that the RegNetX-CBAM3 algorithm achieves the state-of-the-art results over many other excellent algorithms, with the accuracy of 0.9202, purity of 0.9214, completeness of 0.9213, F1-score of 0.9210, and AUC value of 0.9827 on the test set. Moreover, we establish a method of probability confidence calculation considering the classification bias. The confidence degree of galaxies calculated by this method is basically consistent with that of GZ2 and EFIGI, which demonstrates the rationality of this method and also proves that the RegNetX-CBAM3 algorithm can effectively classify galaxies. Therefore, the RegNetX-CBAM3 algorithm can be applied to effectively solve the problem of automatic classification of galaxy morphology. On EFIGI data, the performance of the RegNetX-CBAM3 algorithm does not change substantially with the redshift range. In addition, it should be noted that the use of deep neural networks, manual annotation, and data enhancement may cause classification bias in galaxy images.
+PB  - OUP
+DO  - 10.1093/mnras/stac2697
+SN  - 0035-8711
+N1  - PRISMA_ID: R115 | Source_DB: NASA ADS
+KW  - PRISMA_R115
+ER  -
+
+TY  - JOUR
+TI  - Galaxy Image Classification Based on Citizen Science Data: A Comparative Study
+AU  - Jimenez, Manuel
+AU  - Torres Torres, Mercedes
+AU  - John, Robert
+AU  - Triguero, Isaac
+AD  - AA(Computational Optimisation and Learning Laboratory (COL), School of Computer Science, University of Nottingham, Nottingham, U.K.;), AB(Computer Vision Laboratory (CVL), School of Computer Science, University of Nottingham, Nottingham, U.K.;), AC(Computational Optimisation and Learning Laboratory (COL), School of Computer Science, University of Nottingham, Nottingham, U.K.), AD(Computational Optimisation and Learning Laboratory (COL), School of Computer Science, University of Nottingham, Nottingham, U.K.;)
+JO  - IEEE Access
+VL  - 8
+Y1  - 2020/01/1
+SP  - 47232
+EP  - 47246
+KW  - Feature extraction
+KW  - Iron
+KW  - Task analysis
+KW  - Machine learning
+KW  - Convolutional neural networks
+KW  - Morphology
+KW  - Spirals
+KW  - Astroinformatics
+KW  - autoencoders
+KW  - citizen science
+KW  - convolutional neural networks
+KW  - deep learning
+KW  - feature extraction
+KW  - galaxy morphologies
+KW  - image classification
+UR  - https://scixplorer.org/abs/2020IEEEA...847232J
+N2  - Many research fields are now faced with huge volumes of data automatically generated by specialised equipment. Astronomy is a discipline that deals with large collections of images difficult to handle by experts alone. As a consequence, astronomers have been relying on the power of the crowds, as a form of citizen science, for the classification of galaxy images by amateur people. However, the new generation of telescopes that will produce images at a higher rate highlights the limitations of this approach, and the use of machine learning methods for automatic classification is considered essential. The goal of this paper is to shed light on the automated classification of galaxy images exploring two distinct machine learning strategies. First, following the classical approach consisting of feature extraction together with a classifier, we compare the state-of-the-art feature extractor for this problem, the WND-CHARM, with our proposal based on autoencoders for feature extraction on galaxy images. We then compare these results with an end-to-end classification using convolutional neural networks. To better leverage the available citizen science data, we also investigate a pre-training scheme that exploits both amateur- and expert-labelled data. Our experiments reveal that autoencoders greatly speed up feature extraction in comparison with WND-CHARM and both classification strategies, either using convolutional neural networks or feature extraction, reach comparable accuracy. The use of pre-training in convolutional neural networks, however, has allowed us to provide even better results.
+PB  - IEEE
+DO  - 10.1109/ACCESS.2020.2978804
+N1  - PRISMA_ID: R118 | Source_DB: NASA ADS
+KW  - PRISMA_R118
+ER  -
+
+TY  - JOUR
+TI  - Photometric source detection and classification algorithm based on YOLOv11 and HybridViT embedded with Astrostem
+AU  - Lu, Yuanbao
+AU  - Tu, Liangping
+AU  - Miao, Jiawei
+AU  - Mao, Yu
+AU  - Wang, Yuanjin
+AU  - Ding, Yiyang
+AU  - Liu, Yundan
+AU  - Jia, Luyu
+AD  - AA(University of Science and Technology Liaoning, China), AB(University of Science and Technology Liaoning, China; University of Science and Technology Liaoning, China), AC(University of Science and Technology Liaoning, China), AD(University of Science and Technology Liaoning, China), AE(University of Science and Technology Liaoning, China; -), AF(University of Science and Technology Liaoning, China), AG(University of Science and Technology Liaoning, China), AH(University of Science and Technology Liaoning, China)
+JO  - Publications of the Astronomical Society of Japan
+Y1  - 2026/10/1
+UR  - https://scixplorer.org/abs/2026PASJ..tmp..229L
+N2  - In large-scale astronomical data classification, the accurate classification of galaxies, stars, and quasars typically relies on spectral labels. However, spectral data account for only a small fraction of all astronomical observations, making the automatic fine classification of massive photometric data a persistent challenge. To tackle this challenge, we propose a photometric celestial source detection and classification algorithm based on YOLOv11 and a Hybrid Vision Transformer (HybridViT) embedded with the Astrostem convolutional module. We first utilize YOLOv11 to detect and localize photometric celestial sources, then feed the detected sources into the HybridViT network for fine-grained classification. By introducing a task-adaptive convolutional stem between the raw input and the Patch Embedding layer, HybridViT enhances the extraction of local morphological features for both point sources and extended sources. Experimental results demonstrate that YOLOv11 achieves an mAP@0.5 of 0.979 and an mAP@0.5:0.95 of 0.897. On the SDSS DR16 dataset, HybridViT achieves three-class classification of stars, quasars, and galaxies with an accuracy of 0.892. On the Galaxy Zoo 2 (GZ2) dataset, it further achieves fine-grained morphological classification of six galaxy types-barred spiral galaxies, cigar galaxies, elliptical galaxies, intermediate galaxies, spiral galaxies, and irregular galaxies-with an accuracy of 0.940. The proposed model outperforms mainstream CNN baselines across all metrics. The HybridViT model incorporating Astrostem can accurately extract morphological features from photometric sources, effectively improving the recognition accuracy for various celestial types, and is well suited for intelligent classification of large-scale sky survey photometric data.
+PB  - OUP
+DO  - 10.1093/pasj/psag144
+SN  - 0004-6264
+N1  - PRISMA_ID: R122 | Source_DB: NASA ADS
+KW  - PRISMA_R122
+ER  -
+
+TY  - JOUR
+TI  - Interpretable machine learning for galaxy morphology: A calibrated symbolic concept bottleneck, and why its explanations do not transfer across surveys
+AU  - Chand, Ram
+AD  - AA(Department of Natural Sciences, The Begum Nusrat Bhutto Women University, Sukkur, Sindh, Pakistan)
+JO  - Physics of the Dark Universe
+VL  - 54
+Y1  - 2026/12/1
+SP  - 102503
+KW  - Galaxies
+KW  - Structure -- methods
+KW  - Data analysis -- techniques
+KW  - Image processing -- machine learning -- deep learning -- interpretable machine learning -- symbolic regression -- conformal prediction
+UR  - https://scixplorer.org/abs/2026PDU....5402503C
+N2  - Deep networks classify galaxy morphology at survey scale but expose no auditable reasoning, and post-hoc attributions explain a surrogate rather than the deployed decision. We present the first Concept Bottleneck Model for galaxy morphology: a Zoobot ConvNeXt predicts seventeen physically named concepts---ten Galaxy Zoo tasks and seven statmorphstatistics---and a symbolic-regression head of 153 operator nodes maps them to a Hubble type under split-conformal uncertainty. The seven governing equations are printed in full, so the deployed decision can be read and criticised directly. On 40 498 Galaxy Zoo Evo galaxies we quantify what interpretability costs rather than claiming it is free: an unconstrained ConvNeXt reaches <mml:math><mml:mrow><mml:mi>κ</mml:mi><mml:mo>=</mml:mo><mml:mn>0.601</mml:mn></mml:mrow></mml:math> against the symbolic head's 0.571, while symbolic, dense-linear and boosted-tree heads over the same concepts agree to within 0.002. The cost is therefore attributable to the concept layer, not to the symbolic form, which replaces 1.5 × 10<SUP>7</SUP> parameters at no further penalty. Two findings qualify this. Conformal coverage is marginally exact (88.9% against 90%) but conditionally severe: per-class coverage spans 0.98 for ellipticals to 0.08 for the rarest spiral, so the guarantee is met by over-covering the dominant class. Class-conditional calibration lifts worst-case coverage to 0.885 but triples mean set size and removes singleton predictions altogether---the reliability statement is repaired, the information is not. Applying the frozen pipeline to 161 395 Euclid Q1 galaxies preserves accuracy while a symbolic refit recovers only 42% of the reference rules' concept usage. Accuracy transfer and interpretation transfer are distinct properties, and an accuracy-only audit certifies a pipeline whose explanations have silently changed. Code, seeds and a reproducible benchmark for concept fidelity, conditional coverage and rule stability are released.
+PB  - Elsevier
+DO  - 10.1016/j.dark.2026.102503
+SN  - 2212-6864
+N1  - PRISMA_ID: R123 | Source_DB: NASA ADS
+KW  - PRISMA_R123
+ER  -
+
+TY  - JOUR
+TI  - The redshift evolution of the S0 fraction for z < 1 in COSMOS
+PY  - 2023
+PB  - Oxford University Press
+SN  - 0035-8711
+T2  - Monthly Notices of the Royal Astronomical Society
+DO  - 10.1093/mnras/stad476
+UR  - https://doi.org/10.1093/mnras/stad476
+DA  - 2023-02-14
+AU  - Cavanagh, Mitchell
+C1  - International Centre for Radio Astronomy Research, The University of Western Australia , 7 Fairway, Crawley, WA 6009, Australia
+AU  - Bekki, Kenji
+C1  - International Centre for Radio Astronomy Research, The University of Western Australia , 7 Fairway, Crawley, WA 6009, Australia
+AU  - Groves, Brent
+C1  - International Centre for Radio Astronomy Research, The University of Western Australia , 7 Fairway, Crawley, WA 6009, Australia
+C1  - Research School of Astronomy and Astrophysics, Australian National University, Mt Stromlo Observatory , Weston Creek, ACT 2611, Australia
+LA  - en
+KW  - S0 galaxies
+KW  - galaxy morphology
+KW  - redshift evolution
+KW  - galaxy classification
+KW  - deep learning
+KW  - transfer learning
+KW  - spiral galaxies
+KW  - elliptical galaxies
+KW  - quiescent galaxies
+KW  - star-forming galaxies
+KW  - COSMOS field
+KW  - high-redshift galaxies
+VL  - 520
+IS  - 4
+SP  - 5885
+EP  - 5902
+AB  - Lenticular (S0) galaxies are galaxies that exhibit a bulge and disc component, yet lack any clear spiral features. With features considered intermediary between spirals and ellipticals, S0s have been proposed to be a transitional morphology, however their exact origin and nature is still debated. In this work, we study the redshift evolution of the S0 fraction out to z ∼ 1 using deep learning to classify F814W (i band) Hubble Space Telescope-Advanced Camera for Surveys (HST-ACS) images of 85 378 galaxies in the Cosmic Evolution Survey (COSMOS). We classify galaxies into four morphological categories: elliptical (E), S0, spiral (Sp), and irregular/miscellaneous (IrrM). Our deep learning models, initially trained to classify Sloan Digital Sky Survey (SDSS) images with known morphologies, have been successfully adapted to classify high-redshift COSMOS images via transfer learning and data augmentation, enabling us to classify S0s with superior accuracy. We find that there is an increase in the fraction of S0 galaxies with decreasing redshift, along with a corresponding reduction in the fraction of spirals. We find a bimodality in the mass distribution of our classified S0s, from which we find two separate S0s populations: high-mass S0s, which are mostly red and quiescent; and low-mass S0s, which are generally bluer and include both passive and star-forming S0s, the latter of which cannot solely be explained via the faded spiral formation pathway. We also find that the S0 fraction in high-mass galaxies begins rising at higher z than in low-mass galaxies, implying that high-mass S0s evolved earlier.
+N1  - PRISMA_ID: R150 | Source_DB: OpenAlex
+KW  - PRISMA_R150
+ER  -
+
+TY  - JOUR
+TI  - Mock Observations: Morphological Analysis of Galaxies in TNG100 Simulations
+PY  - 2025
+PB  - Institute of Physics
+SN  - 0067-0049
+T2  - The Astrophysical Journal Supplement Series
+DO  - 10.3847/1538-4365/add5e4
+UR  - https://doi.org/10.3847/1538-4365/add5e4
+DA  - 2025-06-27
+AU  - Gong, Jun-Yu
+C1  - CSST Science Center for the Guangdong-Hongkong-Macau Greater Bay Area, DaXue Road 2, 519082, Zhuhai, People’s Republic of China
+C1  - School of Physics and Astronomy, Sun Yat-sen University, DaXue Road 2, 519082, Zhuhai, People’s Republic of China; linweip5@mail.sysu.edu.cn
+AU  - Lin, Weipeng
+C1  - CSST Science Center for the Guangdong-Hongkong-Macau Greater Bay Area, DaXue Road 2, 519082, Zhuhai, People’s Republic of China
+C1  - School of Physics and Astronomy, Sun Yat-sen University, DaXue Road 2, 519082, Zhuhai, People’s Republic of China; linweip5@mail.sysu.edu.cn
+AU  - Tang, Lin
+C1  - CSST Science Center for the Guangdong-Hongkong-Macau Greater Bay Area, DaXue Road 2, 519082, Zhuhai, People’s Republic of China
+C1  - School of Physics and Astronomy, China West Normal University, ShiDa Road 1, 637002, Nanchong, People’s Republic of China
+AU  - Lan, Yanyao
+C1  - CSST Science Center for the Guangdong-Hongkong-Macau Greater Bay Area, DaXue Road 2, 519082, Zhuhai, People’s Republic of China
+C1  - School of Optoelectronic Engineering, Guangdong Polytechnic Normal University, Guangzhou 510665, People’s Republic of China
+C1  - School of Physics and Astronomy, Sun Yat-sen University, DaXue Road 2, 519082, Zhuhai, People’s Republic of China; linweip5@mail.sysu.edu.cn
+LA  - en
+KW  - galaxy morphology
+KW  - mock observations
+KW  - TNG100 simulation
+KW  - galaxy classification
+KW  - convolutional neural networks
+KW  - early-type galaxies
+KW  - late-type galaxies
+KW  - dwarf galaxies
+KW  - star formation efficiency
+KW  - point spread function
+VL  - 279
+IS  - 1
+SP  - 16
+EP  - 16
+AB  - In this study, we investigate the morphology of galaxies in the TNG100 simulation by applying mock observation techniques and compare the results with the observational data from the Sloan Digital Sky Survey (SDSS). By employing a hierarchical convolutional neural network (CNN) approach, we classify galaxies into four morphological categories (ellipticals, S0/a, Sab/Sb, and Sc/Sd/irregulars). Our findings show that the morphological characteristics of the mock-observed galaxy samples closely match those observed in the SDSS, successfully reproducing key features such as distinct parameter distributions for different types. However, some discrepancies are identified: notably, a significant lack of early-type galaxies (ETGs) in the dwarf galaxy regime (M * < 10 10 M ⊙) and minimal distinction between Sab/Sb and Sc/Sd/irregular galaxies in the mock-observed samples, unlike the clear differences seen in actual observations. These divergences may stem from simulation properties such as elevated star formation efficiency at the low-mass end or resolution limits. Observational effects, including the impact of the point-spread function, sky background, and instrumental noise, can independently cause approximately 7.87% morphological misclassifications by our CNN model. Compared to previous studies using gravity-based definitions of galaxies that failed to clearly distinguish the parameter distributions of ETGs versus late-type galaxies, our brightness-based sample definition method better recovers the observed morphological parameter distributions, especially their distinct differences. Our study underscores that, alongside mock observations, employing galaxy segmentation methods consistent with observational practices is crucial for appropriately recovering realistic morphological parameters from simulations and enabling fair comparisons. A catalog with morphological parameters is provided for a further analysis.
+N1  - PRISMA_ID: R154 | Source_DB: OpenAlex
+KW  - PRISMA_R154
+ER  -
