@@ -1,0 +1,5 @@
+- PRISMA 2020 review of 12 peer-reviewed studies on Hubble-de Vaucouleurs and T-Type.
+- Random-effects meta-analysis (k=7) shows +3.24 pp accuracy gain over base models.
+- Hierarchical and hybrid paradigms yield the largest gains (+7.00 pp, p < 0.0001).
+- Cross-survey domain shift severely degrades fine-grained accuracy (30.05% on RSA).
+- Only 17% share open code and 25% report k-fold SDs, revealing rigor gaps (QA1-QA8).
