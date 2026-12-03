@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this systematic review dataset or meta-analysis code, please cite it as below."
+title: "Deep Learning for Hubble–de Vaucouleurs and T-Type Galaxy Morphology Classification: A Systematic Review and Meta-Analysis"
+type: software
+authors:
+  - family-names: "Morales Robles"
+    given-names: "Jeancarlo"
+    orcid: "https://orcid.org/0009-0006-8220-2395"
+    affiliation: "Universidad Privada Antenor Orrego, Trujillo, Peru"
+  - family-names: "Leon Garcia"
+    given-names: "Axel Erico"
+    orcid: "https://orcid.org/0009-0006-0916-4871"
+    affiliation: "Universidad Privada Antenor Orrego, Trujillo, Peru"
+  - family-names: "Cueva Chávez"
+    given-names: "Walter Manuel"
+    orcid: "https://orcid.org/0000-0001-9660-6354"
+    affiliation: "Universidad Privada Antenor Orrego, Trujillo, Peru"
+year: 2026
+license: MIT
+repository-code: "https://github.com/jeancdevx/Deep-Learning-for-Hubble-de-Vaucouleurs-and-T-Type-Galaxy-Morphology-Classification"
