@@ -47,3 +47,8 @@ Replication package and open data repository accompanying the systematic review 
 pip install -r requirements.txt
 python scripts/meta_analysis.py
 ```
+
+## Permanent Archives & Registration
+- **Zenodo Archival Dataset (v1.0.0):** https://doi.org/10.5281/zenodo.25201723 (Concept DOI: https://doi.org/10.5281/zenodo.25201722)
+- **OSF Retrospective Registration:** https://doi.org/10.17605/OSF.IO/H3MKG
+
